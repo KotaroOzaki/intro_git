@@ -1,2 +1,4 @@
 Gitの練習
 これが変更点です
+・git add
+・git add
